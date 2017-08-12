@@ -6,5 +6,5 @@ Every user registered to the website, can follow other registered users. Every u
 
 A user can add ratings and reviews to their favorite restaurants after searching for them in the search bar. A user can rate or review any number of restaurants. The id of the restaurants the user has rated or reviewed is stored in the user data model.
 
-####project github link https://github.com/nikhilaraya/nikhila-raya-restaurant-project
-####project heroku link https://restaurants-project-webdev.herokuapp.com/project/index.html#!/
+github link https://github.com/nikhilaraya/nikhila-raya-restaurant-project
+heroku link https://restaurants-project-webdev.herokuapp.com/project/index.html#!/
